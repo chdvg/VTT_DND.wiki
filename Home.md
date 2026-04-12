@@ -11,9 +11,9 @@ I created this to help me with visualization and keep track of some key items du
 
 That was it, my first run was using a PowerPoint and an overhead projector, it worked, but it took a long time to get things setup, so I went to work building this little application.   As expected, it grew and grew and is still growing.  I had only seen a few of the paid versions, they all have free limited usage packages but initially it was overkill for what I needed. Most of them seem to be tuned to people playing online together, and my children come to the house once a week, so we didn't need a bunch of screens (thus the projector).
 
-Now I have been a developer professionally for 30 years, but the last 10 of it have been managing development teams in a Fortune 500 company.  Although I am up to date on the latest technology, I don't get to use it much or have much time.    Then along came Claude-Code and this was my opportunity to use it to save time.    So here it is.
+Now I have been a developer professionally for over 30+ years, but the last 15 of it have been managing development teams in a Fortune 500 company.  I didn't have much free time to build something from scratch, but then along came Claude-Code and this was my chance to get something built quickly, here it is.
 
-I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools now I have needed so far
+I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools I have needed.
 
 DM Control Panel
 
@@ -57,5 +57,5 @@ Sends a message on a parchment, center justified to keep it clean and "authentic
 This is where you setup a scene that is accessible from the menu bar with Maps/Audio
 
 
-
+I'll update more as I have time, but check it out, play with it, change it, make it better.
 
