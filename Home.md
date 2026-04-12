@@ -1,4 +1,4 @@
-# Welcome to the VTT_DND wiki!
+# Welcome to the VTT_DND wiki!   (Work in progress..not nearly finished with what is already in the code)
 ![alt](url)
 
 **Why?**
