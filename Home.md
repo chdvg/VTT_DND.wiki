@@ -13,8 +13,49 @@ That was it, my first run was using a PowerPoint and an overhead projector, it w
 
 Now I have been a developer professionally for 30 years, but the last 10 of it have been managing development teams in a Fortune 500 company.  Although I am up to date on the latest technology, I don't get to use it much or have much time.    Then along came Claude-Code and this was my opportunity to use it to save time.    So here it is.
 
-I am not great at layouts, as you will see, you can move things around (mostly)  Here is the base setup which is pretty boring until you start playing with it.
-<img width="414" height="335" alt="image" src="https://git![alt](url)hub.com/user-attachments/assets/3f2f8619-49ba-4e2e-bfbe-386a4afb5bcc" />
+I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools now I have needed so far
+
+DM Control Panel
+
+--Side Panel- 
+1. Can close or open
+2. Has Ordered maps where you can see function play and how to fit the screen
+3. Audio controls 
+
+--Maps/Music
+1. Map setups, image management, pickers,  automation
+2. Sound/Music setup, pickers, automation
+3. Map Controls - Fog of War, Highlighting, Character Tokens and movement
+4. Map Builder - Build on custom maps
+
+--Initiative Tracker
+1. Add Characters and Class
+2. Add Mobs
+3. Quick Roll for all characters
+4. Send (to player screen to see initiatives and who is next)
+5. Next for moving to the next char/mob in the initiative list
+6. Resets, Clears
+7. Adding Buffs/Debuffs to a character with a round counter + custom buffs/debuffs 
+
+--Reference--
+Quick Reference guide, currently with buff/debuff -  Condition, Benefit, Penalty definitions
+
+--Dice Roller--
+1. Dice Roller for d4,d6,d8,d10,d12,d20,d100  
+2. Broadcast toggle - Decides if it sends to the player screen (with roll automation) or just for DM
+
+--Monster lookup--
+   Search to get stats:  Using [Open5e] https://api.open5e.com/      
+
+--Send Image--
+Ability to send an image to the Player screen, anything you have on the server
+
+--Send Text--
+Sends a message on a parchment, center justified to keep it clean and "authentic" :) 
+
+--Scene Builder--
+This is where you setup a scene that is accessible from the menu bar with Maps/Audio
+
 
 
 
