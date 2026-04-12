@@ -30,7 +30,7 @@ DM Control Panel
 1. Map setups, image management, pickers,  automation
 2. Sound/Music setup, pickers, automation
 3. Map Controls - Fog of War, Highlighting, Character Tokens and movement
-4. Map Builder - Build on custom maps
+4. Map Builder - Build custom maps.  Note:  This is VERY basic map, the plan is to make this much better as we move along, but it is several tiers below a mine-craft map currently. I use it for quick builds that just need a general layout, not any real detail.
 
 --Initiative Tracker
 1. Add Characters and Class
