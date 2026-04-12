@@ -1,5 +1,5 @@
 # Welcome to the VTT_DND wiki!   (Work in progress...the Documentation.   ...and the code)
-![alt](url)
+
 
 **Why?**
 
