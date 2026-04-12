@@ -13,7 +13,8 @@ That was it.  I ran my first run using a PowerPoint and an overhead projector, i
 
 The Goal is to NOT to make another online game, D&D is meant for the imagination, this is more for setting the mood and helping the DM keep track of the things to keep the story moving and some wow factor for the players every so often. 
 
-Development
+**The Development**
+
  I have been a developer professionally for over 30+ years, but the last 15 of it have been managing development teams in a Fortune 500 company.  I didn't have much free time to build something from scratch, but then along came Claude-Code and this was my chance to get something built quickly, here it is.
 
 I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools I have needed.
