@@ -9,9 +9,12 @@ I created this to help me with visualization and keep track of some key items du
 * A Map Manager.  For downloading premade maps by talented people around the internet.  I have used several, some paid, some free.
 * Ambience - Music or sounds to pull in the players like: a fire crackling at the campsite, or battle music to let you know something is about to happen.
 
-That was it, my first run was using a PowerPoint and an overhead projector, it worked, but it took a long time to get things setup, so I went to work building this little application.   As expected, it grew and grew and is still growing.  I had only seen a few of the paid versions, they all have free limited usage packages but initially it was overkill for what I needed. Most of them seem to be tuned to people playing online together, and my children come to the house once a week, so we didn't need a bunch of screens (thus the projector).
+That was it.  I ran my first run using a PowerPoint and an overhead projector, it worked, but it took a long time to get things setup, so I went to work building this little application.   As expected, it grew and grew and is still growing.  I had only seen a few of the paid versions, they all have free limited usage packages but initially it was overkill for what I needed. Most of them seem to be tuned to people playing online together, and my children come to the house once a week, so we didn't need a bunch of screens (thus the projector).
 
-Now I have been a developer professionally for over 30+ years, but the last 15 of it have been managing development teams in a Fortune 500 company.  I didn't have much free time to build something from scratch, but then along came Claude-Code and this was my chance to get something built quickly, here it is.
+The Goal is to NOT to make another online game, D&D is meant for the imagination, this is more for setting the mood and helping the DM keep track of the things to keep the story moving and some wow factor for the players every so often. 
+
+Development
+ I have been a developer professionally for over 30+ years, but the last 15 of it have been managing development teams in a Fortune 500 company.  I didn't have much free time to build something from scratch, but then along came Claude-Code and this was my chance to get something built quickly, here it is.
 
 I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools I have needed.
 
