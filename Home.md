@@ -24,7 +24,7 @@ DM Control Panel
 
 Player Panel
 <img width="1765" height="1292" alt="Player_panel" src="https://github.com/user-attachments/assets/7f2df12e-70ac-4042-b634-6d810cb52802" />
-
+<img width="2000" height="1292" alt="Player_panel" src="https://github.com/user-attachments/assets/7f2df12e-70ac-4042-b634-6d810cb52802" />
 
 
 --Side Panel- 
