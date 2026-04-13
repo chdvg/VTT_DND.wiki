@@ -20,6 +20,12 @@ The Goal is to NOT to make another online game, D&D is meant for the imagination
 I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools I have needed.
 
 DM Control Panel
+<img width="1760" height="1354" alt="DM_Control_Panel" src="https://github.com/user-attachments/assets/1dc158be-ec68-4cd3-928f-9fda220b5a1a" />
+
+Player Panel
+<img width="1765" height="1292" alt="Player_panel" src="https://github.com/user-attachments/assets/7f2df12e-70ac-4042-b634-6d810cb52802" />
+
+
 
 --Side Panel- 
 1. Can close or open
