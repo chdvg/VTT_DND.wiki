@@ -19,27 +19,29 @@ The Goal is to NOT to make another online game, D&D is meant for the imagination
 
 I am not great at layouts, as you will see, you can move things around (mostly) and it has the tools I have needed.
 
-DM Control Panel
+## Controls
+
+**DM Control Panel**
 <img width="1760" height="854" alt="DM_Control_Panel" src="https://github.com/user-attachments/assets/1dc158be-ec68-4cd3-928f-9fda220b5a1a" />
-Player Panel
+**Player Panel**
 <img width="1865" height="892" alt="Player_panel" src="https://github.com/user-attachments/assets/7f2df12e-70ac-4042-b634-6d810cb52802" />
-Map Builder
+**Map Builder**
 <img width="1760" height="815" alt="map_builder" src="https://github.com/user-attachments/assets/6dbc9e84-3c7a-4794-b536-196f815c7d17" />
 
 
-DM Controls
---Side Panel- 
+**DM Controls**
+_--Side Panel- _
 1. Can close or open
 2. Has Ordered maps where you can see function play and how to fit the screen
 3. Audio controls 
 
---Maps/Music
+_--Maps/Music_
 1. Map setups, image management, pickers,  automation
 2. Sound/Music setup, pickers, automation
 3. Map Controls - Fog of War, Highlighting, Character Tokens and movement
 4. Map Builder - Build custom maps.  Note:  This is VERY basic map, the plan is to make this much better as we move along, but it is several tiers below a mine-craft map currently. I use it for quick builds that just need a general layout, not any real detail.
 
---Initiative Tracker
+_--Initiative Tracker_
 1. Add Characters and Class
 2. Add Mobs
 3. Quick Roll for all characters
@@ -48,23 +50,23 @@ DM Controls
 6. Resets, Clears
 7. Adding Buffs/Debuffs to a character with a round counter + custom buffs/debuffs 
 
---Reference--
+_--Reference--_
 Quick Reference guide, currently with buff/debuff -  Condition, Benefit, Penalty definitions
 
---Dice Roller--
+_--Dice Roller--_
 1. Dice Roller for d4,d6,d8,d10,d12,d20,d100  
 2. Broadcast toggle - Decides if it sends to the player screen (with roll automation) or just for DM
 
---Monster lookup--
+_--Monster lookup--_
    Search to get stats:  Using [Open5e] https://api.open5e.com/      
 
---Send Image--
+_--Send Image--_
 Ability to send an image to the Player screen, anything you have on the server
 
---Send Text--
+_--Send Text--_
 Sends a message on a parchment, center justified to keep it clean and "authentic" :) 
 
---Scene Builder--
+_--Scene Builder--_
 This is where you setup a scene that is accessible from the menu bar with Maps/Audio
 
 
