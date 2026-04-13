@@ -23,8 +23,11 @@ DM Control Panel
 <img width="1760" height="854" alt="DM_Control_Panel" src="https://github.com/user-attachments/assets/1dc158be-ec68-4cd3-928f-9fda220b5a1a" />
 Player Panel
 <img width="1865" height="892" alt="Player_panel" src="https://github.com/user-attachments/assets/7f2df12e-70ac-4042-b634-6d810cb52802" />
+Map Builder
+<img width="1760" height="815" alt="map_builder" src="https://github.com/user-attachments/assets/6dbc9e84-3c7a-4794-b536-196f815c7d17" />
 
 
+DM Controls
 --Side Panel- 
 1. Can close or open
 2. Has Ordered maps where you can see function play and how to fit the screen
