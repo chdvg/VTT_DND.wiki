@@ -11,7 +11,7 @@ I created this to help me with visualization and keep track of some key items du
 
 That was it.  I ran my first run using a PowerPoint and an overhead projector, it worked, but it took a long time to get things setup, so I went to work building this little application.   As expected, it grew and grew and is still growing.  I had only seen a few of the paid versions, they all have free limited usage packages but initially it was overkill for what I needed. Most of them seem to be tuned to people playing online together, and my children come to the house once a week, so we didn't need a bunch of screens (thus the projector).
 
-The Goal is to NOT to make another online game, D&D is meant for the imagination, this is more for setting the mood and helping the DM keep track of the things to keep the story moving and some wow factor for the players every so often. 
+The Goal is to NOT make another online game, D&D is meant for the imagination, this is more for setting the mood and helping the DM keep track of the things to keep the story moving and some wow factor for the players every so often. 
 
 **The Development**
 
