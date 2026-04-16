@@ -21,14 +21,16 @@ I am not great at layouts, as you will see, you can move things around (mostly) 
 
 ## Controls
 
+
 **DM Control Panel**
-<img width="1763" height="818" alt="DM_Control_Panel2" src="https://github.com/user-attachments/assets/734ae7f7-0da1-4180-a9df-0485205a7f3b" />
+<img width="1715" height="850" alt="DM_Control_Panel3" src="https://github.com/user-attachments/assets/1d865200-9406-404c-a36e-415f45e8eb7f" />
+
 
 **Player Panel**
-<img width="1752" height="827" alt="Player_panel2" src="https://github.com/user-attachments/assets/5aeeaebb-c150-4588-bf16-8f5f4c9774d1" />
+<img width="1722" height="850" alt="Player_panel3" src="https://github.com/user-attachments/assets/808d89a3-0320-44d4-a382-7727df981a41" />
 
 **Map Builder**
-<img width="1760" height="815" alt="map_builder" src="https://github.com/user-attachments/assets/6dbc9e84-3c7a-4794-b536-196f815c7d17" />
+<img width="1760" height="850" alt="map_builder" src="https://github.com/user-attachments/assets/6dbc9e84-3c7a-4794-b536-196f815c7d17" />
 
 
 **DM Controls**
