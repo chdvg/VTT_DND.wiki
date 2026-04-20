@@ -23,7 +23,7 @@ I am not great at layouts, as you will see, you can move things around (mostly) 
 
 
 **DM Control Panel**
-<img width="1715" height="850" alt="DM_Control_Panel3" src="https://github.com/user-attachments/assets/1d865200-9406-404c-a36e-415f45e8eb7f" />
+<img width="1609" height="850" alt="image" src="https://github.com/user-attachments/assets/bf93ca3e-ec93-4dc1-a8e8-d5640d21dd2b" />
 
 
 **Player Panel**
