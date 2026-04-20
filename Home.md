@@ -43,16 +43,12 @@ I am not great at layouts, as you will see, you can move things around (mostly) 
 <img width="261" height="724" alt="image" src="https://github.com/user-attachments/assets/e8c1701c-6bc1-427f-8487-69e7c49a1435" />
 
 
-
-
 **Player Panel**
 <img width="1722" height="850" alt="Player_panel3" src="https://github.com/user-attachments/assets/808d89a3-0320-44d4-a382-7727df981a41" />
 <img width="1922" height="1212" alt="image" src="https://github.com/user-attachments/assets/08b9827d-3d69-4cf9-99fa-b3694d7de8ec" />
 
-
 **Map Builder**
 <img width="1608" height="850" alt="image" src="https://github.com/user-attachments/assets/66c9737e-9f1d-430b-a020-5418d4c901df" />
-
 
 **DM Controls**
 _--Side Panel- _
