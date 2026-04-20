@@ -21,16 +21,37 @@ I am not great at layouts, as you will see, you can move things around (mostly) 
 
 ## Controls
 
-
 **DM Control Panel**
 <img width="1609" height="850" alt="image" src="https://github.com/user-attachments/assets/bf93ca3e-ec93-4dc1-a8e8-d5640d21dd2b" />
+
+**Scene + Audio Management for Maps and Audio**
+<img width="236" height="852" alt="image" src="https://github.com/user-attachments/assets/fdf66bc8-ea2c-47bf-a470-2af7c9324788" />
+
+**Reference - Condits, Rules, Spells, Items, Fetes**
+<img width="525" height="850" alt="image" src="https://github.com/user-attachments/assets/bdb6c2d9-1a3e-40da-b700-62a36cf3ebd3" />
+
+**Monster Lookup**
+<img width="521" height="776" alt="image" src="https://github.com/user-attachments/assets/1a7a1448-a5d8-46d4-bbd0-03fbb55bdcf3" />
+
+**Scene Builder**
+<img width="1046" height="331" alt="image" src="https://github.com/user-attachments/assets/ec5144c3-8506-4c2b-8588-a2e99dce3e19" />
+
+**Dice Roller**
+<img width="268" height="116" alt="image" src="https://github.com/user-attachments/assets/0a309c9c-30be-404c-b402-c3538608c730" />
+
+**Intitiative Tracker + Player Roster**
+<img width="261" height="724" alt="image" src="https://github.com/user-attachments/assets/e8c1701c-6bc1-427f-8487-69e7c49a1435" />
+
+
 
 
 **Player Panel**
 <img width="1722" height="850" alt="Player_panel3" src="https://github.com/user-attachments/assets/808d89a3-0320-44d4-a382-7727df981a41" />
+<img width="1922" height="1212" alt="image" src="https://github.com/user-attachments/assets/08b9827d-3d69-4cf9-99fa-b3694d7de8ec" />
+
 
 **Map Builder**
-<img width="1760" height="850" alt="map_builder" src="https://github.com/user-attachments/assets/6dbc9e84-3c7a-4794-b536-196f815c7d17" />
+<img width="1608" height="850" alt="image" src="https://github.com/user-attachments/assets/66c9737e-9f1d-430b-a020-5418d4c901df" />
 
 
 **DM Controls**
