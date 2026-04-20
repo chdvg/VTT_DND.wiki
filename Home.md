@@ -24,31 +24,7 @@ I am not great at layouts, as you will see, you can move things around (mostly) 
 **DM Control Panel**
 <img width="1609" height="850" alt="image" src="https://github.com/user-attachments/assets/bf93ca3e-ec93-4dc1-a8e8-d5640d21dd2b" />
 
-**Scene + Audio Management for Maps and Audio**
-<img width="236" height="852" alt="image" src="https://github.com/user-attachments/assets/fdf66bc8-ea2c-47bf-a470-2af7c9324788" />
 
-**Reference - Condits, Rules, Spells, Items, Fetes**
-<img width="525" height="850" alt="image" src="https://github.com/user-attachments/assets/bdb6c2d9-1a3e-40da-b700-62a36cf3ebd3" />
-
-**Monster Lookup**
-<img width="521" height="776" alt="image" src="https://github.com/user-attachments/assets/1a7a1448-a5d8-46d4-bbd0-03fbb55bdcf3" />
-
-**Scene Builder**
-<img width="1046" height="331" alt="image" src="https://github.com/user-attachments/assets/ec5144c3-8506-4c2b-8588-a2e99dce3e19" />
-
-**Dice Roller**
-<img width="268" height="116" alt="image" src="https://github.com/user-attachments/assets/0a309c9c-30be-404c-b402-c3538608c730" />
-
-**Intitiative Tracker + Player Roster**
-<img width="261" height="724" alt="image" src="https://github.com/user-attachments/assets/e8c1701c-6bc1-427f-8487-69e7c49a1435" />
-
-
-**Player Panel**
-<img width="1722" height="850" alt="Player_panel3" src="https://github.com/user-attachments/assets/808d89a3-0320-44d4-a382-7727df981a41" />
-<img width="1922" height="1212" alt="image" src="https://github.com/user-attachments/assets/08b9827d-3d69-4cf9-99fa-b3694d7de8ec" />
-
-**Map Builder**
-<img width="1608" height="850" alt="image" src="https://github.com/user-attachments/assets/66c9737e-9f1d-430b-a020-5418d4c901df" />
 
 **DM Controls**
 _--Side Panel- _
@@ -61,6 +37,7 @@ _--Maps/Music_
 2. Sound/Music setup, pickers, automation
 3. Map Controls - Fog of War, Highlighting, Character Tokens and movement
 4. Map Builder - Build custom maps.  Note:  This is VERY basic map, the plan is to make this much better as we move along, but it is several tiers below a mine-craft map currently. I use it for quick builds that just need a general layout, not any real detail.
+<img width="236" height="852" alt="image" src="https://github.com/user-attachments/assets/fdf66bc8-ea2c-47bf-a470-2af7c9324788" 
 
 _--Initiative Tracker_
 1. Add Characters and Class
@@ -70,16 +47,20 @@ _--Initiative Tracker_
 5. Next for moving to the next char/mob in the initiative list
 6. Resets, Clears
 7. Adding Buffs/Debuffs to a character with a round counter + custom buffs/debuffs 
+<img width="261" height="724" alt="image" src="https://github.com/user-attachments/assets/e8c1701c-6bc1-427f-8487-69e7c49a1435" />
 
 _--Reference--_
 Quick Reference guide, currently with buff/debuff -  Condition, Benefit, Penalty definitions
+<img width="525" height="850" alt="image" src="https://github.com/user-attachments/assets/bdb6c2d9-1a3e-40da-b700-62a36cf3ebd3" />
 
 _--Dice Roller--_
 1. Dice Roller for d4,d6,d8,d10,d12,d20,d100  
 2. Broadcast toggle - Decides if it sends to the player screen (with roll automation) or just for DM
+<img width="268" height="116" alt="image" src="https://github.com/user-attachments/assets/0a309c9c-30be-404c-b402-c3538608c730" />
 
 _--Monster lookup--_
-   Search to get stats:  Using [Open5e] https://api.open5e.com/      
+   Search to get stats:  Using [Open5e] https://api.open5e.com/     
+<img width="521" height="776" alt="image" src="https://github.com/user-attachments/assets/1a7a1448-a5d8-46d4-bbd0-03fbb55bdcf3" /> 
 
 _--Send Image--_
 Ability to send an image to the Player screen, anything you have on the server
@@ -89,6 +70,17 @@ Sends a message on a parchment, center justified to keep it clean and "authentic
 
 _--Scene Builder--_
 This is where you setup a scene that is accessible from the menu bar with Maps/Audio
+<img width="1046" height="331" alt="image" src="https://github.com/user-attachments/assets/ec5144c3-8506-4c2b-8588-a2e99dce3e19" />
+
+_--Map Builder--_
+Where you build your owns maps, create add traps or special surprises.  Modify existing maps or add overlays to images
+<img width="1608" height="850" alt="image" src="https://github.com/user-attachments/assets/66c9737e-9f1d-430b-a020-5418d4c901df" />
+
+_--Player Panel--_
+Where the player will see what you want them to see.  I use a project or mod a old monitor to lay flat like a map works really well.
+<img width="1722" height="850" alt="Player_panel3" src="https://github.com/user-attachments/assets/808d89a3-0320-44d4-a382-7727df981a41" />
+<img width="1922" height="1212" alt="image" src="https://github.com/user-attachments/assets/08b9827d-3d69-4cf9-99fa-b3694d7de8ec" />
+
 
 
 I'll update more as I have time, but check it out, play with it, change it, make it better.
